@@ -3,9 +3,9 @@
     {
       "version": "1.8.0",
       "stage": "final",
-      "build": 4,
+      "build": 5,
       "status": "released",
-      "releaseTag": "v1.8.0-4"
+      "releaseTag": "v1.8.0-5"
     }
   ]
 }
