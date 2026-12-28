@@ -1,39 +1,39 @@
 {
   "version": "1.8.0",
   "stage": "final",
-  "build": 5,
+  "build": 6,
   "status": "released",
-  "message": "Compilacion 005",
-  "releaseTag": "v1.8.0-5",
+  "message": "Compilacion 006",
+  "releaseTag": "v1.8.0-6",
   "files": [
     {
-      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-5/starpos.jar",
+      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-6/starpos.jar",
       "target": "starpos.jar",
-      "sha256": "d3cf87f05a66d380ada11f9d080206e3f1dc1f7e633f2ca19aaf5523558759da"
+      "sha256": "4b0f232770090a642703dd882dc7585a0a703b7eae43e41aa32b691cbeccefb4"
     },
     {
-      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-5/lib.zip",
+      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-6/lib.zip",
       "type": "zip",
       "target": "lib",
-      "sha256": "e1d1f95b2445e09ba07d8cfd4d2b7997f970824cea5a4560c1336c0e84661558"
+      "sha256": "0efbf962b371e7b8ea70cfa29b4afdc8e64ebe6137ab0b5dc825831d7e472846"
     },
     {
-      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-5/trx.zip",
+      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-6/trx.zip",
       "type": "zip",
       "target": "trx",
-      "sha256": "660ed3c59c8144b7d4a81c402469bfc37b753003afb219597d932a1c0e45b588"
+      "sha256": "998753cd7e1ad435668f83b8a436d0f6fbb68f2f021010598e275e7faa5d7992"
     },
     {
-      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-5/reports.zip",
+      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-6/reports.zip",
       "type": "zip",
       "target": "reports",
-      "sha256": "1607863440511dce8b704ea4563594cb140d493d01261609c1478df8468ee117"
+      "sha256": "887c15f198e44cc421bbc99070b07ebf4b6deb91d27c7a68cd84472c16961ffc"
     },
     {
-      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-5/themes.zip",
+      "path": "https://github.com/starpos-com-ar/starpos/releases/download/v1.8.0-6/themes.zip",
       "type": "zip",
       "target": "themes",
-      "sha256": "31ef55e45c1c7bc5b11e710d85c7faa0723f8adf5f7084c79f9c98d83b0551f2"
+      "sha256": "b62a6afbb8c2e5560817ef6f830da359563a91fe3c58e100840a155bce3acbf9"
     }
   ],
   "remove": [
@@ -51,7 +51,9 @@
     "lib/ar.com.system.license.client.desktop-1.1.0.jar",
     "lib/ar.com.system.license.client-1.1.0.jar",
     "lib/ar.com.system.license.shared-1.1.0.jar",
-    "lib/ar.com.system.license.core-1.1.0.jar"
+    "lib/ar.com.system.license.core-1.1.0.jar",
+    "lib/electronic-payment-5.2.4.jar",
+    "lib/electronic-payment-5.2.5.jar"
   ],
-  "changelog": "Compilacion 005 de StarPOS 1.8.0"
+  "changelog": "Compilacion 006 de StarPOS 1.8.0"
 }
